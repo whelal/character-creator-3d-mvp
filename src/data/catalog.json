@@ -1,0 +1,90 @@
+{
+  "version": "0.1.0",
+  "categories": [
+    {
+      "id": "sex",
+      "label": "Sex",
+      "type": "single",
+      "options": [
+        {
+          "id": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "id": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "id": "androgynous",
+          "label": "Androgynous"
+        }
+      ]
+    },
+    {
+      "id": "head",
+      "label": "Head Type",
+      "type": "single",
+      "options": [
+        {
+          "id": "oval_a",
+          "label": "Oval A",
+          "primitive": "sphere"
+        },
+        {
+          "id": "heart_b",
+          "label": "Heart B",
+          "primitive": "roundedCube"
+        },
+        {
+          "id": "square_c",
+          "label": "Square C",
+          "primitive": "cube"
+        }
+      ]
+    },
+    {
+      "id": "hair_style",
+      "label": "Hair Style",
+      "type": "single",
+      "options": [
+        {
+          "id": "pixie_01",
+          "label": "Pixie 01",
+          "primitive": "cap"
+        },
+        {
+          "id": "undercut_02",
+          "label": "Undercut 02",
+          "primitive": "band"
+        },
+        {
+          "id": "long_wavy_03",
+          "label": "Long Wavy 03",
+          "primitive": "curtain"
+        }
+      ]
+    },
+    {
+      "id": "outfit",
+      "label": "Outfit",
+      "type": "single",
+      "options": [
+        {
+          "id": "street_01",
+          "label": "Street 01",
+          "primitive": "torsoPlate"
+        },
+        {
+          "id": "corpo_01",
+          "label": "Corpo 01",
+          "primitive": "jacket"
+        },
+        {
+          "id": "nomad_01",
+          "label": "Nomad 01",
+          "primitive": "poncho"
+        }
+      ]
+    }
+  ]
+}
